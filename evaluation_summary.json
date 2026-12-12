@@ -1,0 +1,9 @@
+{
+  "requests": 500,
+  "pass": 500,
+  "warn": 0,
+  "aggregate_issues": {},
+  "global_issues": [],
+  "evaluated_with_llm_judge": false,
+  "allocations": 587
+}
